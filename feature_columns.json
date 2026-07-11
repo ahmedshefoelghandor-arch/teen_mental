@@ -1,0 +1,34 @@
+{
+  "numeric": [
+    "age",
+    "daily_social_media_hours",
+    "sleep_hours",
+    "screen_time_before_sleep",
+    "academic_performance",
+    "physical_activity",
+    "stress_level",
+    "anxiety_level",
+    "addiction_level",
+    "social_interaction_level",
+    "social_daily",
+    "screen_time_"
+  ],
+  "categorical": [
+    "gender",
+    "platform_usage"
+  ],
+  "raw_input_columns": [
+    "age",
+    "gender",
+    "daily_social_media_hours",
+    "platform_usage",
+    "sleep_hours",
+    "screen_time_before_sleep",
+    "academic_performance",
+    "physical_activity",
+    "social_interaction_level",
+    "stress_level",
+    "anxiety_level",
+    "addiction_level"
+  ]
+}
